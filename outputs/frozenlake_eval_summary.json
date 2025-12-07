@@ -1,0 +1,9 @@
+{
+  "env_id": "FrozenLake-v1",
+  "maker": "gymnasium",
+  "episodes": 10000,
+  "eval_episodes": 1000,
+  "success_rate": 0.514,
+  "avg_steps_on_success": 34.33,
+  "notes": "Stochastic (slippery). Success fluctuates; returns are sparse (0/1)."
+}
